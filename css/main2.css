@@ -11,3 +11,24 @@ a {
 a:hover {
     text-decoration: underline;
 }   
+
+/* Featured project in the year lists: a wide crop of the design above its title */
+li.featured {
+    list-style: none;
+    margin: 1.5rem 0 2rem;
+}
+.featured-crop {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+    border: 1px solid #E1E1E1;
+    border-radius: 6px;
+    margin-bottom: 0.8rem;
+}
+.featured-files {
+    display: block;
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 0.3rem;
+}
